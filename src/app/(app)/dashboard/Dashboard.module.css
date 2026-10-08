@@ -1,0 +1,183 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.welcome h1 {
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.statCard {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: var(--font-serif);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 8px;
+}
+
+.ideasGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.ideaCard {
+  background: var(--surface);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 16px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ideaCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.ideaCat {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--rose);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.ideaTitle {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.ideaStatus {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: inline-block;
+  padding: 2px 8px;
+  background: var(--sunken);
+  border-radius: var(--radius-pill);
+}
+
+.memoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.memoryCard {
+  position: relative;
+  aspect-ratio: 16/9;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.memoryImg {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s var(--ease);
+}
+
+.memoryCard:hover .memoryImg {
+  transform: scale(1.05);
+}
+
+.memoryPlaceholder {
+  width: 100%;
+  height: 100%;
+  background: var(--grad-love);
+  opacity: 0.5;
+}
+
+.memoryOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 32px 16px 16px;
+  background: linear-gradient(to top, rgba(15, 6, 12, 0.9), transparent);
+  color: white;
+}
+
+.memoryDate {
+  font-size: 0.75rem;
+  color: var(--on-photo-accent);
+  margin-bottom: 4px;
+}
+
+.memoryTitle {
+  font-weight: 600;
+}
+
+.emptyState {
+  padding: 40px;
+  text-align: center;
+  background: var(--glass);
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--glass-border-strong);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}

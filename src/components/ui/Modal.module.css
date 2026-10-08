@@ -1,0 +1,109 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: var(--overlay);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: fadeIn 0.25s ease both;
+}
+
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: 92dvh;
+  background: linear-gradient(180deg, #ffffff 0%, #fffaf8 100%);
+  border: 1px solid var(--glass-border);
+  border-bottom: none;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  box-shadow: 0 -20px 60px rgba(120, 40, 70, 0.18);
+  outline: none;
+  overflow: hidden;
+  animation: sheetUp 0.45s var(--ease) both;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@keyframes sheetUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.grabber {
+  width: 42px;
+  height: 5px;
+  border-radius: 99px;
+  background: var(--glass-border-strong);
+  margin: 10px auto 0;
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px 6px 24px;
+  flex-shrink: 0;
+}
+
+.title {
+  flex: 1;
+  font-size: 1.35rem;
+}
+
+.floatingClose {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 3;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  color: var(--text);
+}
+
+.body {
+  padding: 14px 24px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px 18px;
+  border-top: 1px solid var(--glass-border);
+  flex-shrink: 0;
+}
+
+@media (min-width: 720px) {
+  .overlay {
+    align-items: center;
+    padding: 24px;
+  }
+
+  .panel {
+    border-radius: var(--radius-xl);
+    border-bottom: 1px solid var(--glass-border);
+    max-height: 88dvh;
+    animation: pop 0.4s var(--ease-spring) both;
+    padding-bottom: 0;
+  }
+
+  .grabber {
+    display: none;
+  }
+
+  .header {
+    padding-top: 22px;
+  }
+
+  .md { max-width: 560px; }
+  .lg { max-width: 860px; }
+  .full { max-width: 1040px; }
+}

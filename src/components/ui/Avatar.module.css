@@ -1,0 +1,17 @@
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: 700;
+  color: #2a0d1a;
+  border: 2px solid var(--bg);
+  flex-shrink: 0;
+  font-family: var(--font-sans);
+  line-height: 1;
+}
+
+.ghost {
+  background: var(--glass-strong);
+  color: var(--text-faint);
+  border: 2px dashed var(--glass-border-strong);
+}

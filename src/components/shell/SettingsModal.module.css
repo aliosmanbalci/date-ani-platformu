@@ -1,0 +1,90 @@
+.members {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--glass-border);
+}
+
+.waiting {
+  border-style: dashed;
+}
+
+.memberText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.memberText span {
+  font-size: 0.8rem;
+}
+
+.editRow {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.editRow .input {
+  padding: 9px 12px;
+}
+
+.inviteBox {
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background: var(--rose-soft);
+  border: 1px solid hsla(343, 76%, 55%, 0.22);
+}
+
+.danger {
+  padding-top: 18px;
+  border-top: 1px solid var(--glass-border);
+}
+
+.confirm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--danger-soft);
+  font-size: 0.88rem;
+}
+
+.account {
+  padding-top: 18px;
+  border-top: 1px solid var(--glass-border);
+}
+
+.accountRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.accountEmail {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
